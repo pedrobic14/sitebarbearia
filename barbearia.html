@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Estilo Clássico</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Estilos personalizados (opcional) -->
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+        .navbar-brand img {
+            height: 50px;
+        }
+        .hero {
+            background-image: url('https://via.placeholder.com/1920x600?text=Banner+Barbearia'); /* Imagem fictícia */
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero h1 {
+            font-size: 3rem;
+        }
+        .services .card {
+            margin-bottom: 20px;
+        }
+        .testimonials .carousel-item {
+            padding: 40px;
+            text-align: center;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="lo" alt="Logo Barbearia"> <!-- Logo fictício -->
+                    Barbearia Estilo Clássico
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre">Sobre Nós</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicos">Serviços</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#depoimentos">Depoimentos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Home -->
+    <section id="home" class="hero">
+        <div class="container text-center">
+            <h1>Bem-vindo à Barbearia Estilo Clássico</h1>
+            <p class="lead">Cortes impecáveis e atendimento de primeira.</p>
+            <a href="#contato" class="btn btn-primary btn-lg">Agende Agora</a>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2>Sobre Nós</h2>
+                    <p>A Barbearia Estilo Clássico é um espaço dedicado ao cuidado masculino, oferecendo cortes de cabelo e barba com técnicas tradicionais e modernas. Nossa proposta é proporcionar uma experiência relaxante e personalizada, valorizando o estilo único de cada cliente.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="sobrenos.jpg" alt="Sobre Nós" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Nossos Serviços</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="corte.jpg" class="card-img-top" alt="Corte de Cabelo">
+                        <div class="card-body">
+                            <h5 class="card-title">Corte de Cabelo</h5>
+                            <p class="card-text">Cortes modernos e clássicos, adaptados ao seu estilo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="barba.jpg" class="card-img-top" alt="Barba">
+                        <div class="card-body">
+                            <h5 class="card-title">Barba</h5>
+                            <p class="card-text">Aparos e modelagens precisas para uma barba impecável.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="hidratacao.jpg" class="card-img-top" alt="Hidratação">
+                        <div class="card-body">
+                            <h5 class="card-title">Hidratação</h5>
+                            <p class="card-text">Tratamentos para manter cabelos e barba saudáveis.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4">Depoimentos</h2>
+            <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <p>"Excelente atendimento! Meu corte ficou perfeito."</p>
+                        <cite>- João Silva</cite>
+                    </div>
+                    <div class="carousel-item">
+                        <p>"Profissionais incríveis, recomendo a todos."</p>
+                        <cite>- Maria Oliveira</cite>
+                    </div>
+                    <div class="carousel-item">
+                        <p>"Ambiente agradável e preços justos."</p>
+                        <cite>- Pedro Santos</cite>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Entre em Contato</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="mensagem" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Barbearia Estilo Clássico. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
